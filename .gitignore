@@ -1,0 +1,20 @@
+# Unreal Engine build artifacts
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+*.sln
+*.xcodeproj/
+*.xcworkspace/
+
+# IDE
+.vs/
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Personal working docs
+TODO.md

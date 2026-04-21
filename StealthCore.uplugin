@@ -1,0 +1,23 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"FriendlyName": "Stealth Core",
+	"Description": "Splinter Cell-style stealth: light/exposure meter, noise propagation (navmesh), guard vision + hearing, interactable/shootable lights. Locomotion-agnostic components.",
+	"Category": "Gameplay",
+	"CreatedBy": "",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "StealthCore",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
